@@ -232,6 +232,7 @@ def run_ctt_preset():
         ctt_status_label.configure(text=f"Error running CTT preset: {e}")
 
 # Function to launch the interactive Chris Titus Tech WinUtil
+
 def launch_ctt_winutil():
     ctt_status_label.configure(text="Launching CTT WinUtil...")
     root.update_idletasks()
@@ -241,14 +242,16 @@ def launch_ctt_winutil():
             [
                 powershell_path,
                 "-NoProfile",
-#                "-ExecutionPolicy",
-#                "Bypass",
                 "-NoExit",
                 "-Command",
                 "irm https://christitus.com/win | iex"
             ]
         )
         ctt_status_label.configure(text="CTT WinUtil launched.")
+    except PermissionError as e:
+        ctt_status_label.configure(
+            text=f"CTT WinUtil launch blocked (likely security software): {e}"
+        )
     except Exception as e:
         ctt_status_label.configure(text=f"Error launching CTT WinUtil: {e}")
         
