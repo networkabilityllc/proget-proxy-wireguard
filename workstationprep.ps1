@@ -212,12 +212,12 @@ Write-Host '------------------------------------------' -ForegroundColor Black -
 
 $chocoPath = 'C:\ProgramData\chocolatey\choco.exe'
 $internalChocoSourceName = 'internal'
-$internalChocoSourceUrl = 'http://10.121.116.1:8624/nuget/choco'
+$internalChocoSourceUrl = 'http://10.5.1.74:8624/nuget/choco'
 
 $wireGuardConfigPath = 'C:\prep\wg\tech.conf'
 $wireGuardExePath = 'C:\Program Files\WireGuard\wireguard.exe'
 
-$proGetHost = '10.121.116.1'
+$proGetHost = '10.5.1.74'
 $proGetPort = 8624
 
 $gitDefaultPath = 'C:\Program Files\Git\bin\git.exe'
