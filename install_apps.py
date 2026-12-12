@@ -246,8 +246,7 @@ def launch_ctt_winutil():
                 "-NoExit",
                 "-Command",
                 "irm https://christitus.com/win | iex"
-            ],
-            creationflags=subprocess.CREATE_NEW_CONSOLE
+            ]
         )
         ctt_status_label.configure(text="CTT WinUtil launched.")
     except Exception as e:
