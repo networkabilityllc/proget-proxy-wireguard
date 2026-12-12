@@ -241,8 +241,8 @@ def launch_ctt_winutil():
             [
                 powershell_path,
                 "-NoProfile",
-                "-ExecutionPolicy",
-                "Bypass",
+#                "-ExecutionPolicy",
+#                "Bypass",
                 "-NoExit",
                 "-Command",
                 "irm https://christitus.com/win | iex"
